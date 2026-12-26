@@ -108,8 +108,8 @@
       "name": "paul",
       "version": "2.0.0",
       "dependencies": {
-        "@fontsource/fjalla-one": "5.3.0",
-        "@fontsource/geo": "5.3.0",
+        "@fontsource/fjalla-one": "6.0.0",
+        "@fontsource/geo": "6.0.0",
         "@tailwindcss/vite": "4.3.5",
         "@tanstack/react-router": "1.170.46",
         "@tanstack/react-start": "1.169.5",
@@ -409,9 +409,9 @@
 
     "@floating-ui/utils": ["@floating-ui/utils@0.2.10", "", {}, "sha512-aGTxbpbg8/b5JfU1HXSrbH3wXZuLPJcNEcZQFMxLs3oSzgtVu6nFPkbbGGUvBcUjKV2YyB9Wxxabo+HEH9tcRQ=="],
 
-    "@fontsource/fjalla-one": ["@fontsource/fjalla-one@5.3.0", "", {}, "sha512-KYJMzU/5Ab7cD7lMiSM8SlqYSuWIb7GOKLH408VfeTZ9JT13j6ctuIbjFYmgQlNYJRVxDf/fxo0TAH9bt/YhMw=="],
+    "@fontsource/fjalla-one": ["@fontsource/fjalla-one@6.0.0", "", {}, "sha512-a8wN7V/l1ilNqJUxUqs1bO8CvYh7gn+cpy++YHtkD2zO/GV/yQNb9wVHSck0GrYOmRI7LZW+n/PFQagJ0DGvGg=="],
 
-    "@fontsource/geo": ["@fontsource/geo@5.3.0", "", {}, "sha512-1rBQfkW/xykM50SPr/crDhIoP0xloHjDueKaJdnIP5YWq0AjOJMekk+bN7/YdU/y48Q2j1KQ+2YnPuRoJgKy5g=="],
+    "@fontsource/geo": ["@fontsource/geo@6.0.0", "", {}, "sha512-1l6EH5vd/CfLamlJrZ3c4GU9IrnOK4hqDddmo++SYqa165wII7yup6xJDKYnbYndwzG4kqnz2d2sgJYxpSqeyQ=="],
 
     "@formatjs/ecma402-abstract": ["@formatjs/ecma402-abstract@2.3.6", "", { "dependencies": { "@formatjs/fast-memoize": "2.2.7", "@formatjs/intl-localematcher": "0.6.2", "decimal.js": "^10.4.3", "tslib": "^2.8.0" } }, "sha512-HJnTFeRM2kVFVr5gr5kH1XP6K0JcJtE7Lzvtr3FS/so5f1kpsqqqxy5JF+FRaO6H2qmcMfAUIox7AJteieRtVw=="],
 
